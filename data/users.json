@@ -1,0 +1,28 @@
+{
+  "valid_user": {
+    "email": "customer@practicesoftwaretesting.com",
+    "password": "welcome01"
+  },
+  "invalid_logins": [
+    {
+      "email": "unknown.customer@practicesoftwaretesting.com",
+      "password": "welcome01",
+      "reason": "unknown email"
+    },
+    {
+      "email": "customer@practicesoftwaretesting.com",
+      "password": "WrongPassword123",
+      "reason": "wrong password"
+    },
+    {
+      "email": "not-a-valid-email",
+      "password": "welcome01",
+      "reason": "bad email format"
+    },
+    {
+      "email": "",
+      "password": "",
+      "reason": "empty credentials"
+    }
+  ]
+}

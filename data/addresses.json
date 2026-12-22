@@ -1,0 +1,10 @@
+{
+  "delivery_address": {
+    "country": "US",
+    "postal_code": "90210",
+    "house_number": "100",
+    "street": "Practice Street",
+    "city": "Beverly Hills",
+    "state": "CA"
+  }
+}

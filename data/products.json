@@ -1,0 +1,14 @@
+{
+  "search_terms": [
+    {"query": "hammer", "expected": "hammer"},
+    {"query": "wrench", "expected": "wrench"}
+  ],
+  "sort_options": [
+    {"value": "name,asc", "label": "name ascending"},
+    {"value": "price,desc", "label": "price descending"}
+  ],
+  "product_to_buy": {
+    "query": "hammer",
+    "quantity": 1
+  }
+}
