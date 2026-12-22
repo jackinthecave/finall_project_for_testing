@@ -185,14 +185,18 @@ I understand and can explain every line in this repository.
 
 ---
 
-## 8. Screenshots for submission (add before submitting)
+## 8. Screenshots for submission
 
-1. Run `pytest -m smoke`, open `reports/report.html`, take a screenshot of the
-   green summary and save it as `docs/report_pass.png` (or embed it above).
-2. Push to GitHub, wait for the green CI run, and screenshot the Actions page
-   as `docs/ci_green.png`.
-3. For the demo: break one assertion on purpose, run that single test, and
-   show the screenshot embedded in the HTML report.
+Passing smoke HTML report (`pytest -m smoke --browser chrome --headless -n 2`):
+
+![Passing smoke HTML report](docs/report_pass.png)
+
+Green GitHub Actions run:
+
+![Green CI run](docs/ci_green.png)
+
+For the demo: break one assertion on purpose, run that single test, and
+show the screenshot embedded in the HTML report.
 
 ---
 
